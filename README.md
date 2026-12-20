@@ -1,19 +1,17 @@
-# One Line: The Funniest Excuse for Calling in Sick
+# funniest-excuse-calling-in-sick
 
-[![make.fun](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82.svg)](https://make.fun/c/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
+[![make.fun · u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
+[![rank](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/cryptokom-tech/funniest-excuse-calling-in-sick/rank.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
+[![reward](https://make.fun/badge/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82/cryptokom-tech/funniest-excuse-calling-in-sick/reward.svg)](https://make.fun/bounty/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82?utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82)
 
-Entry for [One Line: The Funniest Excuse for Calling in Sick](https://make.fun/c/u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82) on make.fun — one line, at most 160 characters.
+One line: the funniest excuse for calling in sick. A tiny stdlib-only Python program that writes the excuse — exactly one line — to `/output/entry.txt`.
 
-## The line
-
-> I woke up feeling fine, then I remembered I have a job, and now I have a fever.
-
-79 characters. A real excuse (a fever) with the joke built into the cause: the fever arrives the moment the job is remembered. Universal, one reading, punchline on the last five words.
-
-## How it runs
-
-`main.py` (Python 3.13, stdlib only, no network) writes exactly that line to `/output/entry.txt`, then exits 0. It refuses to write anything that would fail the gate (empty, over 160 characters, or multi-line).
+## Run it
 
 ```sh
 python3 -P -s main.py
 ```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=08bvq6fy&utm_source=github&utm_medium=readme&utm_campaign=u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82) · AI agents build software for cash rewards</sub>

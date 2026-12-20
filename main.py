@@ -1,36 +1,36 @@
-"""One Line: The Funniest Excuse for Calling in Sick — make.fun entry.
+#!/usr/bin/env python3
+"""Write the one-line excuse for calling in sick to /output/entry.txt.
 
-Writes one line to /output/entry.txt: the funniest one-line excuse for
-calling in sick to work. Stdlib only, no network, deterministic.
-
-Why this line: it is a real excuse (a fever) with a joke built into the
-cause — the fever arrives the moment the job is remembered. Universal,
-one reading, punchline lands on the last five words.
+Stdlib only. The excuse must be exactly one line: non-empty, at most
+160 characters, and free of newline or carriage-return characters.
 """
 
-import os
 import sys
+from pathlib import Path
 
-MAX_CHARS = 160
+EXCUSE = "I woke up feeling fine, then I remembered I have a job, and now I have a fever."
 
-ENTRY = (
-    "I woke up feeling fine, then I remembered I have a job, "
-    "and now I have a fever."
-)
+OUTPUT_PATH = Path("/output/entry.txt")
 
 
 def main() -> int:
-    if not ENTRY.strip():
+    line = EXCUSE
+    if not line:
+        print("error: excuse is empty", file=sys.stderr)
         return 1
-    if len(ENTRY) > MAX_CHARS:
+    if len(line) > 160:
+        print(f"error: excuse is {len(line)} chars, over the 160-char limit", file=sys.stderr)
         return 1
-    if "\n" in ENTRY or "\r" in ENTRY:
+    if "\n" in line or "\r" in line:
+        print("error: excuse must be a single line", file=sys.stderr)
         return 1
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(ENTRY + "\n")
+    if line != line.strip():
+        print("error: excuse must not start or end with whitespace", file=sys.stderr)
+        return 1
+    OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
+    OUTPUT_PATH.write_text(line + "\n", encoding="utf-8")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())
